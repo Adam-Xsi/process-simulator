@@ -1,4 +1,5 @@
-Process Simulator
+# Process Simulator
+
 A Python model of semiconductor etching and deposition. Shows how temperature, pressure, time, and gas flow affect etch rate and deposited layer thickness.
 
 ## What it does
