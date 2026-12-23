@@ -1,6 +1,7 @@
 import re
 
-import simulationdef parse_command(text):
+import simulation
+def parse_command(text):
 
 temp = re.search(r'temperature\s*(\d+)', text)
 
@@ -20,7 +21,8 @@ return {
 
 'gas_flow': float(flow.group(1)) if flow else 100
 
-}def main():
+}
+def main():
 
 print("SI Terminal - Semiconductor Interface")
 
@@ -42,6 +44,7 @@ dep = simulation.deposition_thickness(params , params , params , params )
 
 print(f"Etch rate: {etch:.4f} nm/s")
 
-print(f"Deposited thickness: {dep:.2f} nm")if name == "main":
+print(f"Deposited thickness: {dep:.2f} nm")
+if name == "main":
 
 main()
