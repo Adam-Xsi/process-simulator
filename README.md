@@ -22,7 +22,7 @@ Deposited thickness: 0.00 nm
 Limitations
 Simplified single-step model. Real processes use multi-step recipes and plasma chemistry. This is a baseline for parameter studies.
 
-Next steps
+## Next steps
 
 - scipy optimizer for target thickness
 - Streamlit web interface
