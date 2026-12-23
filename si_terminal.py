@@ -2,13 +2,13 @@ import re
 
 import simulationdef parse_command(text):
 
-temp = re.search(r'temperature\s(\d+)', text)
+temp = re.search(r'temperature\s*(\d+)', text)
 
-pressure = re.search(r'pressure\s(\d+)', text)
+pressure = re.search(r'pressure\s*(\d+)', text)
 
-time_val = re.search(r'time\s(\d+)', text)
+time_val = re.search(r'time\s*(\d+)', text)
 
-flow = re.search(r'flow\s(\d+)', text)
+flow = re.search(r'flow\s*(\d+)', text)
 
 return {
 
@@ -22,7 +22,7 @@ return {
 
 }def main():
 
-print("SI Terminal — Semiconductor Interface")
+print("SI Terminal - Semiconductor Interface")
 
 print("Example: temperature 500 pressure 50 time 60 flow 100")
 
