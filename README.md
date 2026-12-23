@@ -10,10 +10,10 @@ A Python model of semiconductor etching and deposition. Shows how temperature, p
 
 ## Parameters
 
-- Temperature — Kelvin
-- Pressure — Pascals
-- Time — seconds
-- Gas flow — sccm
+- Temperature - Kelvin
+- Pressure - Pascals
+- Time - seconds
+- Gas flow - sccm
 
 ## Run
 
