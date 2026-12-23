@@ -23,6 +23,6 @@ Limitations
 Simplified single-step model. Real processes use multi-step recipes and plasma chemistry. This is a baseline for parameter studies.
 
 Next steps
-Matplotlib plot of rate versus temperature
-scipy optimizer for target thickness
-Streamlit web interface
+
+- scipy optimizer for target thickness
+- Streamlit web interface
