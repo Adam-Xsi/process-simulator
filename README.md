@@ -27,7 +27,6 @@ python3 simulation.py
 ![Etch rate plot](https://raw.githubusercontent.com/Adam-Xsi/process-simulator/main/Figure_1.png)
 
 Etch rate: 0.0003 nm/s
-
 Deposited thickness: 0.00 nm
 
 Limitations
