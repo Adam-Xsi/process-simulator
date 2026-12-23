@@ -1,16 +1,22 @@
 Process Simulator
 A Python model of semiconductor etching and deposition. Shows how temperature, pressure, time, and gas flow affect etch rate and deposited layer thickness.
 
-What it does
-Etch rate via Arrhenius-type equation
-Deposition thickness from the same inputs
-Output in nanometers per second and nanometers
-Parameters
-Temperature - Kelvin
-Pressure - Pascals
-Time - seconds
-Gas flow - sccm
-Run
+## What it does
+
+- Etch rate via Arrhenius-type equation
+- Deposition thickness from the same inputs
+- SI terminal for command-line parameter input
+- Output in nanometers per second and nanometers
+
+## Parameters
+
+- Temperature — Kelvin
+- Pressure — Pascals
+- Time — seconds
+- Gas flow — sccm
+
+## Run
+
 git clone https://github.com/Adam-Xsi/process-simulator.git
 cd process-simulator
 python3 simulation.py
