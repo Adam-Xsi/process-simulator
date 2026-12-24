@@ -17,4 +17,5 @@ col1.metric("Etch rate", f"{etch:.4f} nm/s")
 col2.metric("Deposited thickness", f"{dep:.2f} nm")
 
 temps = list(range(300, 801, 50))
-rates = st.line_chart(dict(zip(temps, rates)))
+rates = [simulation.etch_rate(t, pressure, time, gas_flow) for t in temps]
+st.line_chart(dict(zip(temps, rates)))
