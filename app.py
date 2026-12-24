@@ -16,5 +16,5 @@ col1, col2 = st.columns(2)
 col1.metric("Etch rate", f"{etch:.4f} nm/s")
 col2.metric("Deposited thickness", f"{dep:.2f} nm")
 
-st.line_chart({"Temperature": ,
-               "Etch rate": })
+temps = list(range(300, 801, 50))
+rates = st.line_chart(dict(zip(temps, rates)))
