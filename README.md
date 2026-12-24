@@ -26,19 +26,16 @@ cd process-simulator
 pip3 install -r requirements.txt
 python3 simulation.py
 
-```markdown
 ## SI Terminal
 
 ```bash
 python3 si_terminal.py
 
-```markdown
 ## Web interface
 
 ```bash
 streamlit run app.py
 
-```markdown
 ## Optimizer
 
 ```bash
