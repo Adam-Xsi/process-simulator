@@ -48,7 +48,4 @@ Deposited thickness: 0.00 nm
 
 Simplified single-step model. Real fab processes use multi-step recipes, plasma chemistry, and chamber geometry. This is a baseline for exploring parameter sensitivity.
 
-## Next steps
 
-- scipy optimizer for target thickness
-- Streamlit web interface
