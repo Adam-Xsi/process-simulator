@@ -20,7 +20,6 @@ A Python model of semiconductor etching and deposition. Shows how temperature, p
 
 ## Run
 
-```bash
 git clone https://github.com/Adam-Xsi/process-simulator.git
 cd process-simulator
 pip3 install -r requirements.txt
@@ -28,17 +27,14 @@ python3 simulation.py
 
 ## SI Terminal
 
-```bash
 python3 si_terminal.py
 
 ## Web interface
 
-```bash
 streamlit run app.py
 
 ## Optimizer
 
-```bash
 python3 optimize.py
 
 ## Example output
