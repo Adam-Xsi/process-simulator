@@ -29,8 +29,9 @@ python3 simulation.py
 Etch rate: 0.0003 nm/s
 Deposited thickness: 0.00 nm
 
-Limitations
-Simplified single-step model. Real processes use multi-step recipes and plasma chemistry. This is a baseline for parameter studies.
+## Limitations
+
+Simplified single-step model. Real fab processes use multi-step recipes, plasma chemistry, and chamber geometry. This is a baseline for exploring parameter sensitivity.
 
 ## Next steps
 
