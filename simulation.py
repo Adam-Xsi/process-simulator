@@ -1,32 +1,32 @@
 import math
 
 def etch_rate(temperature, pressure, time, gas_flow):
-    # Упрощённая модель скорости травления
-    # temperature в Кельвинах, pressure в Па, time в секундах, gas_flow в sccm
-    k = 0.02  # константа скорости реакции
-    activation_energy = 0.5  # эВ
+    # Simplified etch rate model
+    # temperature in Kelvin, pressure in Pa, time in seconds, gas_flow in sccm
+    k = 0.02  # rate constant
+    activation_energy = 0.5  # eV
     rate = k * gas_flow * math.exp(-activation_energy / (8.617e-5 * temperature))
-    rate *= math.sqrt(pressure / 100)  # зависимость от давления
+    rate *= math.sqrt(pressure / 100)  # pressure dependence
     return rate
 
 def deposition_thickness(temperature, pressure, time, gas_flow):
-    # Упрощённая модель осаждения слоя
+    # Simplified deposition model
     rate = etch_rate(temperature, pressure, time, gas_flow) * 0.3
     thickness = rate * time
     return thickness
 
 def main():
-    # Параметры по умолчанию
-    temperature = 400 + 273  # 400°C в Кельвинах
-    pressure = 50  # Па
-    time = 60  # секунд
+    # Default parameters
+    temperature = 400 + 273  # 400 C in Kelvin
+    pressure = 50  # Pa
+    time = 60  # seconds
     gas_flow = 100  # sccm
 
     etch = etch_rate(temperature, pressure, time, gas_flow)
     dep = deposition_thickness(temperature, pressure, time, gas_flow)
 
-    print(f"Скорость травления: {etch:.4f} нм/с")
-    print(f"Толщина осаждённого слоя: {dep:.2f} нм")
+    print(f"Etch rate: {etch:.4f} nm/s")
+    print(f"Deposited thickness: {dep:.4f} nm")
 
 if __name__ == "__main__":
     main()

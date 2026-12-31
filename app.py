@@ -14,7 +14,7 @@ dep = simulation.deposition_thickness(temperature, pressure, time, gas_flow)
 
 col1, col2 = st.columns(2)
 col1.metric("Etch rate", f"{etch:.4f} nm/s")
-col2.metric("Deposited thickness", f"{dep:.2f} nm")
+col2.metric("Deposited thickness", f"{dep:.4f} nm")
 
 temps = list(range(300, 801, 50))
 rates = [simulation.etch_rate(t, pressure, time, gas_flow) for t in temps]
