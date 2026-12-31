@@ -11,6 +11,8 @@ A Python model of semiconductor etching and deposition. Shows how temperature, p
 - Temperature optimizer for target thickness
 - Output in nanometers per second and nanometers
 
+The etch rate is instantaneous. Time affects the deposited layer thickness, not the etch rate.
+
 ## Parameters
 
 - Temperature - Kelvin
@@ -27,6 +29,8 @@ python3 simulation.py
 
 ## SI Terminal
 
+Enter temperature in Kelvin. Values may be integers or decimals.
+
 python3 si_terminal.py
 
 ## Web interface
@@ -42,7 +46,11 @@ python3 optimize.py
 ![Etch rate plot](https://raw.githubusercontent.com/Adam-Xsi/process-simulator/main/Figure_1.png)
 
 Etch rate: 0.0003 nm/s
-Deposited thickness: 0.00 nm
+Deposited thickness: 0.0046 nm
+
+## Plot
+
+Run python plot.py to regenerate Figure_1.png.
 
 ## Limitations
 
